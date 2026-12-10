@@ -23,6 +23,24 @@
 </head>
 <body>
   <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+    <defs>
+      <!-- Use the source colors as a mask and fill each mark with the same emerald ink. -->
+      <filter id="logo-dark-ink" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" result="mark" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -.68 -2.29 -.23 2.9 0"/>
+        <feFlood class="project-logo-ink"/>
+        <feComposite in2="mark" operator="in"/>
+      </filter>
+      <filter id="logo-light-ink" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" result="mark" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  .285 .958 .097 0 -.27"/>
+        <feFlood class="project-logo-ink"/>
+        <feComposite in2="mark" operator="in"/>
+      </filter>
+      <filter id="logo-gradient-ink" color-interpolation-filters="sRGB">
+        <feColorMatrix type="matrix" result="mark" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.8 1.8 0 0 -2.37"/>
+        <feFlood class="project-logo-ink"/>
+        <feComposite in2="mark" operator="in"/>
+      </filter>
+    </defs>
     <symbol id="icon-x" viewBox="0 0 24 24">
       <path fill="currentColor" d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-7.2L5.7 22H2.5l7.2-8.3L.8 2h6.5l4.4 6.6L18.9 2Zm-1.1 18h1.7L6.3 4H4.4z"/>
     </symbol>
@@ -40,6 +58,9 @@
     <symbol id="icon-whatsapp" viewBox="0 0 24 24">
       <path d="M3 21l1.3-4.5A8.8 8.8 0 1 1 8 20l-5 1Z" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"/>
       <path fill="currentColor" d="M9.5 7.5c-.3-.6-1.5-.4-1.8.2-.8 1.4 0 3.1 1.4 4.8 1.5 1.8 3.8 3 5.6 3 .8 0 1.6-.5 1.9-1.2.1-.4 0-.7-.4-.9l-2.1-1c-.3-.1-.5-.1-.7.2l-.7.8c-1.5-.5-2.7-1.7-3.3-3l.6-.7c.2-.2.2-.5.1-.8Z"/>
+    </symbol>
+    <symbol id="icon-telegram" viewBox="0 0 24 24">
+      <path d="M21 3 3 10.5l6 2.2 2.2 6.3 3.1-3.6 4.1 3.6L21 3ZM9 12.7l7.7-5.3-5.3 7.1-.2 4.5" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
     </symbol>
     <symbol id="icon-mail" viewBox="0 0 24 24">
       <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/>
@@ -131,31 +152,31 @@
     <section class="section shell" id="work" aria-labelledby="work-title">
       <h2 id="work-title" data-reveal>Selected work.</h2>
       <div class="projects">
-        <!-- To update a project logo, replace its PNG in assets/ using the same filename. -->
+        <!-- Replace a logo using the same filename and format. Match the filter to the new image's background. -->
         <article class="project" data-reveal>
-          <div class="project-image"><img src="assets/azager-logo.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="project-image"><img class="logo-dark" src="assets/azager-logo.png" alt="" loading="lazy" decoding="async"></div>
           <h3>Azager</h3>
           <p class="project-role">Co-founder · Head of Operations &amp; Marketing</p>
           <p class="project-copy">A marketplace for campus communities.</p>
           <details class="project-highlight">
             <summary>My role<span class="sr-only"> at Azager</span></summary>
-            <p>I co-founded Azager and lead its operations and marketing. My focus is how the marketplace runs and how it reaches campus communities.</p>
+            <p>I co-founded Azager Uniben and lead its operations and marketing. My focus is how the marketplace runs and how it reaches campus communities. Buit a community of student vendor that bring their products to the marketplace.</p>
           </details>
-          <a class="project-link" href="https://uniben.azager.com">Visit Azager <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg></a>
+          <a class="project-link" href="https://uniben.azager.com"> See Azager <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg></a>
         </article>
         <article class="project" data-reveal>
-          <div class="project-image"><img src="assets/endless-protocol-logo.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="project-image"><img class="logo-light" src="assets/Endless.jpg" alt="" loading="lazy" decoding="async"></div>
           <h3>Endless Protocol</h3>
           <p class="project-role">Web3 community leadership</p>
           <p class="project-copy">Community growth and moderation for Endless Protocol in Africa.</p>
           <details class="project-highlight">
             <summary>My role<span class="sr-only"> at Endless Protocol</span></summary>
-            <p>I served as Africa Community Growth Lead, Moderator, and Lead Ambassador. I helped grow the community in Africa and moderated its discussions.</p>
+            <p>I served as Africa Community Growth Lead, Moderator, and Lead Ambassador. I helped grow the community in Africa and moderated its discussions. Represented Endless Protocol in Different evennts around Nigeria and connected with KOLs around the continent.</p>
           </details>
-          <a class="project-link" href="https://endless.link">Visit Endless Protocol <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg></a>
+          <a class="project-link" href="https://x.com/Endless_DAO_"> See Endless Protocol <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg></a>
         </article>
         <article class="project" data-reveal>
-          <div class="project-image"><img src="assets/luffa-logo.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="project-image"><img class="logo-gradient" src="assets/Luffa.jpg" alt="" loading="lazy" decoding="async"></div>
           <h3>Luffa</h3>
           <p class="project-role">Product education &amp; content</p>
           <p class="project-copy">Content and explainers that help people understand the Luffa product.</p>
@@ -163,18 +184,18 @@
             <summary>My role<span class="sr-only"> at Luffa</span></summary>
             <p>As a content creator and product explainer, I made educational content to help people get familiar with Luffa.</p>
           </details>
-          <a class="project-link" href="https://luffa.im">Visit Luffa <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg></a>
+          <a class="project-link" href="https://x.com/LuffaApp">See Luffa <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg></a>
         </article>
         <article class="project" data-reveal>
-          <div class="project-image"><img src="assets/pillow-logo.png" alt="" loading="lazy" decoding="async"></div>
+          <div class="project-image"><img class="logo-dark" src="assets/Pillow%20funds.jpg" alt="" loading="lazy" decoding="async"></div>
           <h3>Pillow</h3>
-          <p class="project-role">Product education &amp; content</p>
-          <p class="project-copy">Content and explainers that help people understand the Pillow product.</p>
+          <p class="project-role">Student Ambassador &amp; content creator</p>
+          <p class="project-copy"> Student Ambassador at the University of Benin. Content and explainers that help people understand the Pillow product.</p>
           <details class="project-highlight">
             <summary>My role<span class="sr-only"> at Pillow</span></summary>
-            <p>I created educational content and product explainers to make Pillow easier to understand.</p>
+            <p>I created educational content and product explainers to make Pillow easier to understand for students and users. I also preached about the importance of financial literacy and saving in dollars as a way to save purchasing power in a country like Nigeria where the Naira is volatile.</p>
           </details>
-          <a class="project-link" href="https://pillow.funds">Visit Pillow <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg></a>
+          <a class="project-link" href="https://x.com/PillowFund">See Pillow <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg></a>
         </article>
       </div>
     </section>
@@ -183,17 +204,45 @@
       <div class="shell split">
         <h2 id="experience-title" data-reveal>Experience.</h2>
         <ol class="timeline" data-reveal>
+         
           <li>
             <p class="dates"><time datetime="2025-11">November 2025</time> – Present</p>
             <div><h3>Azager</h3><p>Co-founder, Head of Operations &amp; Marketing</p></div>
           </li>
+         
           <li>
             <p class="dates"><time datetime="2025-08">August 2025</time> – <time datetime="2026-06">June 2026</time></p>
             <div><h3>Endless Protocol</h3><p>Africa Community Growth Lead / Moderator / Lead Ambassador</p></div>
           </li>
+          
           <li>
             <p class="dates"><time datetime="2025-08">August 2025</time> – <time datetime="2026-06">June 2026</time></p>
             <div><h3>Luffa</h3><p>Content Creator &amp; Product Explainer</p></div>
+          </li>
+          
+           <li>
+            <p class="dates"><time datetime="2022-11">November 2022</time> – <time datetime="2023-06">June 2023</time></p>
+            <div><h3>Pillow Funds</h3><p>Student Ambassador &amp; Content Creator</p></div>
+          </li>
+          
+          <li>
+            <p class="dates"><time datetime="2021-11">November 2020</time> – <time datetime="2022-11">November 2022</time></p>
+            <div><h3>Prozzy Media Studio</h3><p>Photographer &amp; Videographer</p></div>
+          </li>
+
+          <li>
+            <p class="dates"><time datetime="2019-03">March 2019</time> – <time datetime="2023-10">October 2023</time></p>
+            <div><h3>Bestinland Logistics Ltd</h3><p>Branch Manager &amp; creative director</p></div>
+          </li>
+
+          <li>
+            <p class="dates"><time datetime="2017-12">December 2017</time> – <time datetime="2018-12">December 2018</time></p>
+            <div><h3>Emmikeyat Computer Institute </h3><p>Graphics Designer &amp; Instructor</p></div>
+          </li>
+         
+          <li>
+            <p class="dates"><time datetime="2014-07">July 2014</time> – <time datetime="2015-10">October 2015</time></p>
+            <div><h3>AllStars Computer institute </h3><p> Cyber Cafe Manager &amp; Computer Instructor</p></div>
           </li>
         </ol>
       </div>
@@ -242,36 +291,48 @@
         <div>
           <p class="section-label">Contact</p>
           <h2 id="contact-title">Let’s make something happen.</h2>
-          <a class="contact-action" href="https://www.linkedin.com/in/genhibee">
-            <svg class="icon" aria-hidden="true"><use href="#icon-linkedin"/></svg>
-            Connect on LinkedIn
+          <a class="contact-action" href="https://x.com/Gen_Hibee">
+            <svg class="icon" aria-hidden="true"><use href="#icon-x"/></svg>
+            Reach me on X
             <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg>
           </a>
         </div>
         <ul class="contact-links">
           <li>
-            <a href="https://x.com/Gen_Hibee">
-              <span class="contact-name"><svg class="icon" aria-hidden="true"><use href="#icon-x"/></svg>X</span>
-              <span class="contact-detail">@Gen_Hibee <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg></span>
+            <a href="https://www.linkedin.com/in/genhibee">
+              <span class="contact-name"><svg class="icon" aria-hidden="true"><use href="#icon-linkedin"/></svg>LinkedIn</span>
+              <span class="contact-detail">/in/genhibee <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg></span>
             </a>
           </li>
-          <!-- Replace these placeholder rows with links when the profile or chat URLs are available. -->
-          <li class="contact-placeholder">
-            <span class="contact-name"><svg class="icon" aria-hidden="true"><use href="#icon-tiktok"/></svg>TikTok</span>
-            <span class="contact-detail">Profile link pending</span>
+          <li>
+            <a href="https://www.tiktok.com/@genhibee">
+              <span class="contact-name"><svg class="icon" aria-hidden="true"><use href="#icon-tiktok"/></svg>TikTok</span>
+              <span class="contact-detail">@genhibee <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg></span>
+            </a>
           </li>
-          <li class="contact-placeholder">
-            <span class="contact-name"><svg class="icon" aria-hidden="true"><use href="#icon-instagram"/></svg>Instagram</span>
-            <span class="contact-detail">Profile link pending</span>
+          <li>
+            <a href="https://www.instagram.com/gen.hibee">
+              <span class="contact-name"><svg class="icon" aria-hidden="true"><use href="#icon-instagram"/></svg>Instagram</span>
+              <span class="contact-detail">@gen.hibee <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg></span>
+            </a>
           </li>
-          <li class="contact-placeholder">
-            <span class="contact-name"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>WhatsApp</span>
-            <span class="contact-detail">Chat link pending</span>
+          <li>
+            <a href="https://t.me/GenHibee">
+              <span class="contact-name"><svg class="icon" aria-hidden="true"><use href="#icon-telegram"/></svg>Telegram</span>
+              <span class="contact-detail">@GenHibee <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg></span>
+            </a>
           </li>
-          <!-- Replace the placeholder with a mailto link once an address is available. -->
-          <li class="contact-placeholder">
-            <span class="contact-name"><svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg>Email</span>
-            <span class="contact-detail">Address pending</span>
+          <li>
+            <a href="https://wa.link/hrs4tb">
+              <span class="contact-name"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>WhatsApp</span>
+              <span class="contact-detail">Start a chat <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"/></svg></span>
+            </a>
+          </li>
+          <li>
+            <a href="mailto:bilincky@gmail.com">
+              <span class="contact-name"><svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg>Email</span>
+              <span class="contact-detail">bilincky@gmail.com</span>
+            </a>
           </li>
         </ul>
       </div>
@@ -285,9 +346,10 @@
       <nav class="footer-socials" aria-label="Social profiles">
         <a href="https://x.com/Gen_Hibee"><svg class="icon" aria-hidden="true"><use href="#icon-x"/></svg>X</a>
         <a href="https://www.linkedin.com/in/genhibee"><svg class="icon" aria-hidden="true"><use href="#icon-linkedin"/></svg>LinkedIn</a>
-        <span class="footer-pending"><svg class="icon" aria-hidden="true"><use href="#icon-tiktok"/></svg>TikTok<span class="sr-only"> profile link pending</span></span>
-        <span class="footer-pending"><svg class="icon" aria-hidden="true"><use href="#icon-instagram"/></svg>Instagram<span class="sr-only"> profile link pending</span></span>
-        <span class="footer-pending"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>WhatsApp<span class="sr-only"> chat link pending</span></span>
+        <a href="https://www.tiktok.com/@genhibee"><svg class="icon" aria-hidden="true"><use href="#icon-tiktok"/></svg>TikTok</a>
+        <a href="https://www.instagram.com/gen.hibee"><svg class="icon" aria-hidden="true"><use href="#icon-instagram"/></svg>Instagram</a>
+        <a href="https://t.me/GenHibee"><svg class="icon" aria-hidden="true"><use href="#icon-telegram"/></svg>Telegram</a>
+        <a href="https://wa.link/hrs4tb"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"/></svg>WhatsApp</a>
       </nav>
     </div>
   </footer>
